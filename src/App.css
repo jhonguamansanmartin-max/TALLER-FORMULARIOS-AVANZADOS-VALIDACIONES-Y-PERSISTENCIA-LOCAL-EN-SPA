@@ -1,0 +1,132 @@
+.contenedor {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Tabla */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.tabla th, .tabla td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla th {
+  background-color: #1a1a2e;
+  color: white;
+}
+
+.tabla tr:hover {
+  background-color: #f9f9f9;
+}
+
+.tabla button {
+  margin-right: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.tabla button.btn-editar {
+  background-color: #0f3460;
+  color: white;
+}
+
+.tabla button.btn-eliminar {
+  background-color: #e94560;
+  color: white;
+}
+
+/* Formulario */
+.formulario {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-weight: bold;
+}
+
+.formulario input[type="text"],
+.formulario input[type="number"],
+.formulario select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+.label-checkbox {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.formulario-botones {
+  display: flex;
+  gap: 1rem;
+}
+
+.formulario button[type="submit"] {
+  padding: 0.6rem 1.5rem;
+  background-color: #0f3460;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.formulario button[type="button"] {
+  padding: 0.6rem 1.5rem;
+  background-color: #aaa;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* 404 */
+.pagina-404 {
+  text-align: center;
+  padding: 4rem;
+}
+
+.pagina-404 h1 {
+  font-size: 6rem;
+  color: #e94560;
+}
+
+.pagina-404 p {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+  color: #555;
+}
+
+.pagina-404 a {
+  color: #0f3460;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
